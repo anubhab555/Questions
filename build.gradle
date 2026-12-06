@@ -31,14 +31,14 @@ tasks.named('test') {
 }
 
 application {
-    mainClass = 'com.systemdesign.ratelimiter.RateLimiterDemo'
+    mainClass = 'com.systemdesign.developer_tools.ratelimiter.Main'
 }
 
 // Task to run rate limiter demo
 tasks.register('demoRateLimiter', JavaExec) {
     group = 'application'
     description = 'Run the rate limiter demo'
-    mainClass = 'com.systemdesign.ratelimiter.RateLimiterDemo'
+    mainClass = 'com.systemdesign.developer_tools.ratelimiter.Main'
     classpath = sourceSets.main.runtimeClasspath
 }
 
@@ -46,7 +46,7 @@ tasks.register('demoRateLimiter', JavaExec) {
 tasks.register('demoConsistentHashing', JavaExec) {
     group = 'application'
     description = 'Run the consistent hashing demo'
-    mainClass = 'com.systemdesign.consistenthashing.ConsistentHashingDemo'
+    mainClass = 'com.systemdesign.developer_tools.consistenthashing.ConsistentHashingDemo'
     classpath = sourceSets.main.runtimeClasspath
 }
 
@@ -54,6 +54,6 @@ tasks.register('demoConsistentHashing', JavaExec) {
 tasks.register('demoKeyValueStore', JavaExec) {
     group = 'application'
     description = 'Run the key-value store demo'
-    mainClass = 'com.systemdesign.keyvaluestore.KeyValueStoreDemo'
+    mainClass = 'com.systemdesign.developer_tools.keyvaluestore.KeyValueStoreDemo'
     classpath = sourceSets.main.runtimeClasspath
 }
